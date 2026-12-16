@@ -4,8 +4,11 @@
 
 [Official website](https://parkinkind.com/) · [Features](https://parkinkind.com/features.html) · [Privacy](https://parkinkind.com/privacy.html) · [Support](https://parkinkind.com/support.html)
 
-## Why it exists
+![ParkinKind brain and journal logo](https://parkinkind.com/assets/brand/approved-brain-journal.svg)
 
+![ParkinKind Home screen with synthetic demonstration data](https://parkinkind.com/assets/screenshots/home.jpg)
+
+## Why it exists
 The details of a day can be difficult to remember weeks later in an appointment. ParkinKind offers a calm place to record observations, keep user-entered routines in view, and choose what to bring into a conversation with a healthcare professional.
 
 ## Available in the limited iPhone beta
